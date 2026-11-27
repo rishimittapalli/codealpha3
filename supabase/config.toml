@@ -1,0 +1,4 @@
+project_id = "teamflow"
+
+[functions.teamflow-ai]
+verify_jwt = true
